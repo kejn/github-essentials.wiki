@@ -8,6 +8,10 @@ Here's how to get started. For alternative methods go [[here|Installation#altern
 
 For contributions see the [[Contributing]] guide.
 
+# Work on docs offline
+
+Clone this wiki repo to your local PC and commit changes once you are ready.
+
 # Alternative methods
 
 Here is a list of alternative installation methods.
